@@ -1,0 +1,4 @@
+,gross_margin_eur,degradation_cost_eur,net_margin_eur,charged_mwh,discharged_mwh,equivalent_full_cycles,terminal_energy_adjustment_eur,net_eur_per_mw_year,capture_rate_vs_perfect
+perfect_foresight,690208.38,141830.62,548377.76,8199.25,7091.53,443.22,0.0,54837.78,1.0
+daily_perfect,690737.08,141830.62,548362.58,8192.21,7091.53,443.22,-543.88,54836.26,1.0
+rolling_forecast,609808.19,146001.82,463141.82,8431.79,7300.09,456.26,-664.55,46314.18,0.84
